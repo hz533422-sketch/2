@@ -1,0 +1,8 @@
+{
+  "name": "智筑进度 - SmartBuild AI",
+  "description": "An AI-driven construction management platform integrating BIM, IoT, and GenAI for predictive scheduling and risk control.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
